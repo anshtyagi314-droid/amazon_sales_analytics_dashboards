@@ -1,0 +1,1978 @@
+﻿Order_ID,Returned,Reason
+O000004,Yes,Damaged
+O000009,Yes,Late Delivery
+O000017,Yes,Damaged
+O000020,Yes,Wrong Item
+O000021,Yes,Wrong Item
+O000035,Yes,Wrong Item
+O000036,Yes,Damaged
+O000061,Yes,Damaged
+O000069,Yes,Wrong Item
+O000087,Yes,Wrong Item
+O000088,Yes,Damaged
+O000089,Yes,Damaged
+O000100,Yes,Damaged
+O000124,Yes,Wrong Item
+O000126,Yes,Damaged
+O000145,Yes,Wrong Item
+O000166,Yes,Late Delivery
+O000186,Yes,Damaged
+O000195,Yes,Damaged
+O000211,Yes,Wrong Item
+O000228,Yes,Late Delivery
+O000229,Yes,Damaged
+O000232,Yes,Late Delivery
+O000244,Yes,Late Delivery
+O000266,Yes,Late Delivery
+O000269,Yes,Late Delivery
+O000273,Yes,Wrong Item
+O000275,Yes,Wrong Item
+O000280,Yes,Wrong Item
+O000286,Yes,Wrong Item
+O000295,Yes,Damaged
+O000299,Yes,Late Delivery
+O000304,Yes,Damaged
+O000317,Yes,Wrong Item
+O000323,Yes,Damaged
+O000340,Yes,Damaged
+O000377,Yes,Damaged
+O000390,Yes,Late Delivery
+O000417,Yes,Damaged
+O000428,Yes,Late Delivery
+O000438,Yes,Damaged
+O000473,Yes,Wrong Item
+O000477,Yes,Damaged
+O000496,Yes,Late Delivery
+O000539,Yes,Damaged
+O000551,Yes,Damaged
+O000556,Yes,Late Delivery
+O000589,Yes,Late Delivery
+O000635,Yes,Wrong Item
+O000646,Yes,Damaged
+O000651,Yes,Wrong Item
+O000654,Yes,Wrong Item
+O000659,Yes,Late Delivery
+O000669,Yes,Damaged
+O000699,Yes,Damaged
+O000721,Yes,Damaged
+O000732,Yes,Damaged
+O000736,Yes,Late Delivery
+O000737,Yes,Wrong Item
+O000744,Yes,Damaged
+O000746,Yes,Damaged
+O000790,Yes,Damaged
+O000796,Yes,Damaged
+O000806,Yes,Wrong Item
+O000835,Yes,Wrong Item
+O000843,Yes,Damaged
+O000846,Yes,Late Delivery
+O000852,Yes,Damaged
+O000854,Yes,Damaged
+O000862,Yes,Damaged
+O000885,Yes,Late Delivery
+O000898,Yes,Late Delivery
+O000902,Yes,Wrong Item
+O000908,Yes,Damaged
+O000941,Yes,Wrong Item
+O000956,Yes,Late Delivery
+O000965,Yes,Damaged
+O000970,Yes,Late Delivery
+O000980,Yes,Late Delivery
+O000998,Yes,Wrong Item
+O000999,Yes,Late Delivery
+O001003,Yes,Wrong Item
+O001005,Yes,Late Delivery
+O001013,Yes,Damaged
+O001018,Yes,Damaged
+O001031,Yes,Damaged
+O001066,Yes,Damaged
+O001076,Yes,Damaged
+O001090,Yes,Wrong Item
+O001106,Yes,Wrong Item
+O001121,Yes,Late Delivery
+O001134,Yes,Damaged
+O001136,Yes,Damaged
+O001151,Yes,Damaged
+O001166,Yes,Wrong Item
+O001175,Yes,Damaged
+O001176,Yes,Late Delivery
+O001193,Yes,Damaged
+O001197,Yes,Late Delivery
+O001200,Yes,Damaged
+O001224,Yes,Damaged
+O001231,Yes,Damaged
+O001241,Yes,Late Delivery
+O001243,Yes,Wrong Item
+O001252,Yes,Wrong Item
+O001267,Yes,Wrong Item
+O001277,Yes,Damaged
+O001290,Yes,Late Delivery
+O001292,Yes,Damaged
+O001308,Yes,Late Delivery
+O001336,Yes,Damaged
+O001341,Yes,Late Delivery
+O001346,Yes,Late Delivery
+O001356,Yes,Wrong Item
+O001359,Yes,Late Delivery
+O001367,Yes,Late Delivery
+O001372,Yes,Wrong Item
+O001401,Yes,Late Delivery
+O001409,Yes,Late Delivery
+O001416,Yes,Late Delivery
+O001429,Yes,Late Delivery
+O001445,Yes,Late Delivery
+O001452,Yes,Late Delivery
+O001453,Yes,Late Delivery
+O001455,Yes,Damaged
+O001473,Yes,Damaged
+O001478,Yes,Late Delivery
+O001484,Yes,Damaged
+O001497,Yes,Damaged
+O001502,Yes,Late Delivery
+O001505,Yes,Wrong Item
+O001513,Yes,Late Delivery
+O001518,Yes,Late Delivery
+O001521,Yes,Damaged
+O001524,Yes,Late Delivery
+O001554,Yes,Damaged
+O001563,Yes,Damaged
+O001566,Yes,Damaged
+O001575,Yes,Late Delivery
+O001592,Yes,Damaged
+O001597,Yes,Damaged
+O001605,Yes,Late Delivery
+O001637,Yes,Wrong Item
+O001640,Yes,Wrong Item
+O001654,Yes,Late Delivery
+O001658,Yes,Late Delivery
+O001659,Yes,Damaged
+O001669,Yes,Wrong Item
+O001689,Yes,Late Delivery
+O001709,Yes,Wrong Item
+O001711,Yes,Late Delivery
+O001732,Yes,Damaged
+O001739,Yes,Wrong Item
+O001775,Yes,Damaged
+O001786,Yes,Wrong Item
+O001790,Yes,Late Delivery
+O001803,Yes,Wrong Item
+O001816,Yes,Damaged
+O001824,Yes,Damaged
+O001835,Yes,Wrong Item
+O001849,Yes,Damaged
+O001851,Yes,Damaged
+O001853,Yes,Damaged
+O001859,Yes,Late Delivery
+O001860,Yes,Wrong Item
+O001864,Yes,Wrong Item
+O001870,Yes,Late Delivery
+O001903,Yes,Late Delivery
+O001945,Yes,Damaged
+O001958,Yes,Damaged
+O001964,Yes,Wrong Item
+O001974,Yes,Damaged
+O001976,Yes,Damaged
+O001988,Yes,Wrong Item
+O001992,Yes,Damaged
+O001995,Yes,Late Delivery
+O002010,Yes,Damaged
+O002032,Yes,Wrong Item
+O002033,Yes,Damaged
+O002047,Yes,Late Delivery
+O002061,Yes,Damaged
+O002078,Yes,Late Delivery
+O002090,Yes,Late Delivery
+O002104,Yes,Wrong Item
+O002106,Yes,Wrong Item
+O002110,Yes,Late Delivery
+O002119,Yes,Late Delivery
+O002120,Yes,Wrong Item
+O002134,Yes,Damaged
+O002138,Yes,Wrong Item
+O002150,Yes,Late Delivery
+O002181,Yes,Late Delivery
+O002184,Yes,Wrong Item
+O002185,Yes,Late Delivery
+O002189,Yes,Damaged
+O002198,Yes,Damaged
+O002200,Yes,Wrong Item
+O002212,Yes,Wrong Item
+O002215,Yes,Wrong Item
+O002238,Yes,Wrong Item
+O002241,Yes,Wrong Item
+O002262,Yes,Wrong Item
+O002278,Yes,Damaged
+O002293,Yes,Late Delivery
+O002313,Yes,Wrong Item
+O002359,Yes,Damaged
+O002375,Yes,Damaged
+O002377,Yes,Late Delivery
+O002383,Yes,Wrong Item
+O002384,Yes,Damaged
+O002386,Yes,Wrong Item
+O002390,Yes,Damaged
+O002393,Yes,Damaged
+O002396,Yes,Wrong Item
+O002404,Yes,Wrong Item
+O002405,Yes,Damaged
+O002408,Yes,Wrong Item
+O002414,Yes,Late Delivery
+O002416,Yes,Wrong Item
+O002430,Yes,Damaged
+O002452,Yes,Damaged
+O002459,Yes,Damaged
+O002469,Yes,Late Delivery
+O002472,Yes,Wrong Item
+O002486,Yes,Late Delivery
+O002488,Yes,Damaged
+O002492,Yes,Late Delivery
+O002503,Yes,Wrong Item
+O002522,Yes,Late Delivery
+O002539,Yes,Damaged
+O002546,Yes,Late Delivery
+O002564,Yes,Wrong Item
+O002574,Yes,Late Delivery
+O002589,Yes,Damaged
+O002592,Yes,Wrong Item
+O002595,Yes,Late Delivery
+O002622,Yes,Wrong Item
+O002626,Yes,Damaged
+O002636,Yes,Damaged
+O002638,Yes,Late Delivery
+O002675,Yes,Wrong Item
+O002681,Yes,Damaged
+O002683,Yes,Late Delivery
+O002692,Yes,Damaged
+O002699,Yes,Damaged
+O002731,Yes,Damaged
+O002733,Yes,Wrong Item
+O002735,Yes,Damaged
+O002746,Yes,Wrong Item
+O002752,Yes,Late Delivery
+O002767,Yes,Wrong Item
+O002772,Yes,Wrong Item
+O002775,Yes,Damaged
+O002784,Yes,Damaged
+O002785,Yes,Late Delivery
+O002786,Yes,Late Delivery
+O002788,Yes,Damaged
+O002792,Yes,Wrong Item
+O002796,Yes,Wrong Item
+O002802,Yes,Late Delivery
+O002806,Yes,Wrong Item
+O002807,Yes,Damaged
+O002812,Yes,Wrong Item
+O002825,Yes,Late Delivery
+O002838,Yes,Wrong Item
+O002863,Yes,Damaged
+O002927,Yes,Wrong Item
+O002947,Yes,Damaged
+O002956,Yes,Wrong Item
+O002966,Yes,Late Delivery
+O002968,Yes,Wrong Item
+O002970,Yes,Damaged
+O002975,Yes,Damaged
+O002982,Yes,Late Delivery
+O002983,Yes,Wrong Item
+O002984,Yes,Damaged
+O002988,Yes,Late Delivery
+O002991,Yes,Late Delivery
+O003000,Yes,Wrong Item
+O003005,Yes,Late Delivery
+O003031,Yes,Damaged
+O003033,Yes,Damaged
+O003035,Yes,Wrong Item
+O003054,Yes,Wrong Item
+O003060,Yes,Late Delivery
+O003063,Yes,Damaged
+O003075,Yes,Late Delivery
+O003081,Yes,Late Delivery
+O003087,Yes,Damaged
+O003090,Yes,Damaged
+O003101,Yes,Wrong Item
+O003102,Yes,Wrong Item
+O003108,Yes,Damaged
+O003120,Yes,Late Delivery
+O003128,Yes,Wrong Item
+O003144,Yes,Late Delivery
+O003152,Yes,Wrong Item
+O003157,Yes,Late Delivery
+O003167,Yes,Wrong Item
+O003176,Yes,Damaged
+O003188,Yes,Late Delivery
+O003224,Yes,Wrong Item
+O003243,Yes,Wrong Item
+O003251,Yes,Wrong Item
+O003271,Yes,Late Delivery
+O003283,Yes,Damaged
+O003292,Yes,Damaged
+O003300,Yes,Wrong Item
+O003328,Yes,Late Delivery
+O003329,Yes,Wrong Item
+O003340,Yes,Late Delivery
+O003351,Yes,Wrong Item
+O003353,Yes,Damaged
+O003355,Yes,Late Delivery
+O003385,Yes,Late Delivery
+O003415,Yes,Wrong Item
+O003425,Yes,Damaged
+O003433,Yes,Wrong Item
+O003442,Yes,Damaged
+O003443,Yes,Late Delivery
+O003452,Yes,Wrong Item
+O003453,Yes,Damaged
+O003456,Yes,Wrong Item
+O003462,Yes,Damaged
+O003464,Yes,Late Delivery
+O003475,Yes,Late Delivery
+O003491,Yes,Damaged
+O003492,Yes,Late Delivery
+O003493,Yes,Late Delivery
+O003513,Yes,Wrong Item
+O003529,Yes,Damaged
+O003542,Yes,Wrong Item
+O003544,Yes,Wrong Item
+O003545,Yes,Wrong Item
+O003568,Yes,Damaged
+O003596,Yes,Late Delivery
+O003605,Yes,Damaged
+O003631,Yes,Damaged
+O003632,Yes,Wrong Item
+O003637,Yes,Wrong Item
+O003648,Yes,Damaged
+O003656,Yes,Damaged
+O003671,Yes,Late Delivery
+O003679,Yes,Wrong Item
+O003693,Yes,Late Delivery
+O003695,Yes,Late Delivery
+O003702,Yes,Damaged
+O003709,Yes,Damaged
+O003710,Yes,Damaged
+O003716,Yes,Damaged
+O003718,Yes,Damaged
+O003722,Yes,Late Delivery
+O003726,Yes,Damaged
+O003730,Yes,Wrong Item
+O003744,Yes,Late Delivery
+O003749,Yes,Damaged
+O003754,Yes,Wrong Item
+O003758,Yes,Wrong Item
+O003764,Yes,Wrong Item
+O003791,Yes,Wrong Item
+O003797,Yes,Wrong Item
+O003804,Yes,Late Delivery
+O003828,Yes,Late Delivery
+O003834,Yes,Damaged
+O003838,Yes,Late Delivery
+O003840,Yes,Damaged
+O003851,Yes,Wrong Item
+O003854,Yes,Late Delivery
+O003856,Yes,Late Delivery
+O003875,Yes,Wrong Item
+O003879,Yes,Wrong Item
+O003881,Yes,Late Delivery
+O003907,Yes,Wrong Item
+O003908,Yes,Wrong Item
+O003910,Yes,Wrong Item
+O003916,Yes,Wrong Item
+O003954,Yes,Late Delivery
+O004008,Yes,Late Delivery
+O004027,Yes,Late Delivery
+O004038,Yes,Wrong Item
+O004056,Yes,Damaged
+O004059,Yes,Late Delivery
+O004064,Yes,Late Delivery
+O004077,Yes,Damaged
+O004078,Yes,Late Delivery
+O004093,Yes,Late Delivery
+O004104,Yes,Wrong Item
+O004112,Yes,Wrong Item
+O004113,Yes,Late Delivery
+O004116,Yes,Late Delivery
+O004120,Yes,Damaged
+O004121,Yes,Late Delivery
+O004147,Yes,Late Delivery
+O004162,Yes,Damaged
+O004195,Yes,Wrong Item
+O004226,Yes,Late Delivery
+O004228,Yes,Damaged
+O004229,Yes,Late Delivery
+O004250,Yes,Late Delivery
+O004258,Yes,Damaged
+O004265,Yes,Late Delivery
+O004267,Yes,Late Delivery
+O004279,Yes,Wrong Item
+O004281,Yes,Late Delivery
+O004283,Yes,Wrong Item
+O004284,Yes,Late Delivery
+O004289,Yes,Damaged
+O004294,Yes,Late Delivery
+O004322,Yes,Late Delivery
+O004344,Yes,Late Delivery
+O004345,Yes,Damaged
+O004360,Yes,Wrong Item
+O004361,Yes,Damaged
+O004375,Yes,Late Delivery
+O004380,Yes,Damaged
+O004421,Yes,Damaged
+O004425,Yes,Wrong Item
+O004426,Yes,Damaged
+O004442,Yes,Late Delivery
+O004455,Yes,Late Delivery
+O004510,Yes,Wrong Item
+O004513,Yes,Late Delivery
+O004517,Yes,Damaged
+O004528,Yes,Damaged
+O004533,Yes,Late Delivery
+O004546,Yes,Late Delivery
+O004557,Yes,Wrong Item
+O004562,Yes,Wrong Item
+O004570,Yes,Wrong Item
+O004580,Yes,Wrong Item
+O004584,Yes,Late Delivery
+O004598,Yes,Wrong Item
+O004606,Yes,Damaged
+O004620,Yes,Wrong Item
+O004626,Yes,Late Delivery
+O004643,Yes,Wrong Item
+O004655,Yes,Wrong Item
+O004656,Yes,Wrong Item
+O004697,Yes,Damaged
+O004701,Yes,Wrong Item
+O004705,Yes,Damaged
+O004708,Yes,Damaged
+O004726,Yes,Late Delivery
+O004740,Yes,Wrong Item
+O004743,Yes,Late Delivery
+O004748,Yes,Late Delivery
+O004788,Yes,Damaged
+O004799,Yes,Late Delivery
+O004810,Yes,Wrong Item
+O004814,Yes,Damaged
+O004841,Yes,Wrong Item
+O004842,Yes,Wrong Item
+O004849,Yes,Wrong Item
+O004864,Yes,Late Delivery
+O004865,Yes,Damaged
+O004867,Yes,Late Delivery
+O004879,Yes,Late Delivery
+O004890,Yes,Damaged
+O004893,Yes,Late Delivery
+O004894,Yes,Damaged
+O004898,Yes,Late Delivery
+O004900,Yes,Damaged
+O004906,Yes,Late Delivery
+O004909,Yes,Damaged
+O004913,Yes,Damaged
+O004925,Yes,Late Delivery
+O004933,Yes,Late Delivery
+O004967,Yes,Wrong Item
+O004971,Yes,Wrong Item
+O004981,Yes,Late Delivery
+O004987,Yes,Damaged
+O004994,Yes,Late Delivery
+O004995,Yes,Late Delivery
+O005014,Yes,Wrong Item
+O005033,Yes,Late Delivery
+O005070,Yes,Late Delivery
+O005087,Yes,Late Delivery
+O005098,Yes,Late Delivery
+O005107,Yes,Damaged
+O005109,Yes,Damaged
+O005156,Yes,Late Delivery
+O005165,Yes,Late Delivery
+O005169,Yes,Damaged
+O005170,Yes,Damaged
+O005187,Yes,Damaged
+O005190,Yes,Wrong Item
+O005204,Yes,Wrong Item
+O005206,Yes,Damaged
+O005219,Yes,Damaged
+O005220,Yes,Wrong Item
+O005230,Yes,Wrong Item
+O005234,Yes,Damaged
+O005236,Yes,Wrong Item
+O005244,Yes,Late Delivery
+O005266,Yes,Damaged
+O005270,Yes,Late Delivery
+O005282,Yes,Damaged
+O005295,Yes,Wrong Item
+O005301,Yes,Wrong Item
+O005323,Yes,Wrong Item
+O005348,Yes,Late Delivery
+O005353,Yes,Wrong Item
+O005360,Yes,Late Delivery
+O005415,Yes,Late Delivery
+O005418,Yes,Damaged
+O005442,Yes,Wrong Item
+O005443,Yes,Late Delivery
+O005453,Yes,Damaged
+O005461,Yes,Late Delivery
+O005477,Yes,Wrong Item
+O005514,Yes,Wrong Item
+O005516,Yes,Damaged
+O005517,Yes,Wrong Item
+O005518,Yes,Late Delivery
+O005538,Yes,Damaged
+O005551,Yes,Late Delivery
+O005588,Yes,Late Delivery
+O005594,Yes,Damaged
+O005596,Yes,Damaged
+O005598,Yes,Damaged
+O005607,Yes,Late Delivery
+O005609,Yes,Late Delivery
+O005613,Yes,Late Delivery
+O005628,Yes,Wrong Item
+O005641,Yes,Damaged
+O005653,Yes,Damaged
+O005657,Yes,Late Delivery
+O005661,Yes,Damaged
+O005662,Yes,Damaged
+O005682,Yes,Damaged
+O005683,Yes,Late Delivery
+O005697,Yes,Wrong Item
+O005699,Yes,Damaged
+O005724,Yes,Wrong Item
+O005729,Yes,Wrong Item
+O005740,Yes,Damaged
+O005761,Yes,Damaged
+O005780,Yes,Late Delivery
+O005797,Yes,Damaged
+O005807,Yes,Wrong Item
+O005817,Yes,Damaged
+O005826,Yes,Damaged
+O005836,Yes,Late Delivery
+O005871,Yes,Wrong Item
+O005897,Yes,Wrong Item
+O005899,Yes,Wrong Item
+O005902,Yes,Wrong Item
+O005911,Yes,Wrong Item
+O005925,Yes,Late Delivery
+O005935,Yes,Damaged
+O005971,Yes,Wrong Item
+O005975,Yes,Wrong Item
+O005991,Yes,Damaged
+O006000,Yes,Wrong Item
+O006017,Yes,Damaged
+O006022,Yes,Damaged
+O006024,Yes,Damaged
+O006025,Yes,Late Delivery
+O006037,Yes,Late Delivery
+O006050,Yes,Damaged
+O006052,Yes,Wrong Item
+O006059,Yes,Damaged
+O006065,Yes,Late Delivery
+O006072,Yes,Wrong Item
+O006087,Yes,Late Delivery
+O006090,Yes,Late Delivery
+O006091,Yes,Wrong Item
+O006098,Yes,Damaged
+O006117,Yes,Damaged
+O006121,Yes,Late Delivery
+O006127,Yes,Late Delivery
+O006141,Yes,Wrong Item
+O006143,Yes,Wrong Item
+O006146,Yes,Wrong Item
+O006150,Yes,Damaged
+O006163,Yes,Wrong Item
+O006175,Yes,Damaged
+O006185,Yes,Damaged
+O006196,Yes,Wrong Item
+O006214,Yes,Wrong Item
+O006215,Yes,Late Delivery
+O006218,Yes,Late Delivery
+O006223,Yes,Damaged
+O006227,Yes,Wrong Item
+O006228,Yes,Damaged
+O006240,Yes,Late Delivery
+O006245,Yes,Wrong Item
+O006246,Yes,Damaged
+O006251,Yes,Late Delivery
+O006254,Yes,Damaged
+O006256,Yes,Wrong Item
+O006266,Yes,Late Delivery
+O006278,Yes,Wrong Item
+O006289,Yes,Late Delivery
+O006295,Yes,Damaged
+O006297,Yes,Late Delivery
+O006299,Yes,Damaged
+O006327,Yes,Late Delivery
+O006341,Yes,Late Delivery
+O006343,Yes,Late Delivery
+O006351,Yes,Damaged
+O006365,Yes,Late Delivery
+O006370,Yes,Late Delivery
+O006378,Yes,Wrong Item
+O006383,Yes,Damaged
+O006386,Yes,Late Delivery
+O006387,Yes,Late Delivery
+O006408,Yes,Late Delivery
+O006410,Yes,Wrong Item
+O006412,Yes,Wrong Item
+O006417,Yes,Wrong Item
+O006421,Yes,Wrong Item
+O006431,Yes,Late Delivery
+O006441,Yes,Late Delivery
+O006449,Yes,Damaged
+O006461,Yes,Wrong Item
+O006462,Yes,Late Delivery
+O006465,Yes,Late Delivery
+O006477,Yes,Wrong Item
+O006482,Yes,Late Delivery
+O006484,Yes,Late Delivery
+O006485,Yes,Wrong Item
+O006503,Yes,Late Delivery
+O006508,Yes,Damaged
+O006515,Yes,Damaged
+O006517,Yes,Damaged
+O006521,Yes,Late Delivery
+O006525,Yes,Late Delivery
+O006529,Yes,Wrong Item
+O006545,Yes,Late Delivery
+O006557,Yes,Damaged
+O006562,Yes,Damaged
+O006575,Yes,Damaged
+O006585,Yes,Late Delivery
+O006589,Yes,Late Delivery
+O006595,Yes,Wrong Item
+O006599,Yes,Wrong Item
+O006612,Yes,Wrong Item
+O006665,Yes,Late Delivery
+O006668,Yes,Late Delivery
+O006673,Yes,Wrong Item
+O006681,Yes,Wrong Item
+O006682,Yes,Late Delivery
+O006686,Yes,Late Delivery
+O006687,Yes,Wrong Item
+O006705,Yes,Late Delivery
+O006706,Yes,Damaged
+O006708,Yes,Damaged
+O006721,Yes,Late Delivery
+O006723,Yes,Late Delivery
+O006739,Yes,Wrong Item
+O006742,Yes,Late Delivery
+O006752,Yes,Damaged
+O006768,Yes,Damaged
+O006779,Yes,Wrong Item
+O006799,Yes,Wrong Item
+O006810,Yes,Late Delivery
+O006824,Yes,Damaged
+O006827,Yes,Wrong Item
+O006850,Yes,Late Delivery
+O006855,Yes,Damaged
+O006868,Yes,Late Delivery
+O006877,Yes,Late Delivery
+O006889,Yes,Late Delivery
+O006891,Yes,Damaged
+O006905,Yes,Late Delivery
+O006939,Yes,Late Delivery
+O006940,Yes,Damaged
+O006963,Yes,Late Delivery
+O006968,Yes,Damaged
+O006974,Yes,Wrong Item
+O006982,Yes,Late Delivery
+O006984,Yes,Wrong Item
+O006994,Yes,Wrong Item
+O007031,Yes,Late Delivery
+O007044,Yes,Late Delivery
+O007047,Yes,Damaged
+O007053,Yes,Wrong Item
+O007065,Yes,Wrong Item
+O007077,Yes,Late Delivery
+O007085,Yes,Wrong Item
+O007098,Yes,Damaged
+O007103,Yes,Wrong Item
+O007111,Yes,Wrong Item
+O007118,Yes,Late Delivery
+O007119,Yes,Damaged
+O007124,Yes,Damaged
+O007129,Yes,Late Delivery
+O007130,Yes,Late Delivery
+O007136,Yes,Wrong Item
+O007138,Yes,Wrong Item
+O007140,Yes,Late Delivery
+O007145,Yes,Late Delivery
+O007153,Yes,Damaged
+O007165,Yes,Wrong Item
+O007167,Yes,Damaged
+O007169,Yes,Damaged
+O007171,Yes,Damaged
+O007173,Yes,Wrong Item
+O007179,Yes,Late Delivery
+O007193,Yes,Damaged
+O007199,Yes,Wrong Item
+O007214,Yes,Wrong Item
+O007218,Yes,Damaged
+O007228,Yes,Wrong Item
+O007266,Yes,Damaged
+O007270,Yes,Damaged
+O007293,Yes,Late Delivery
+O007300,Yes,Late Delivery
+O007315,Yes,Late Delivery
+O007318,Yes,Damaged
+O007319,Yes,Damaged
+O007327,Yes,Late Delivery
+O007333,Yes,Wrong Item
+O007344,Yes,Wrong Item
+O007351,Yes,Wrong Item
+O007361,Yes,Late Delivery
+O007373,Yes,Wrong Item
+O007388,Yes,Damaged
+O007393,Yes,Wrong Item
+O007398,Yes,Damaged
+O007413,Yes,Damaged
+O007438,Yes,Wrong Item
+O007477,Yes,Late Delivery
+O007486,Yes,Damaged
+O007502,Yes,Wrong Item
+O007508,Yes,Late Delivery
+O007509,Yes,Damaged
+O007529,Yes,Damaged
+O007530,Yes,Wrong Item
+O007531,Yes,Late Delivery
+O007549,Yes,Damaged
+O007555,Yes,Wrong Item
+O007558,Yes,Damaged
+O007560,Yes,Wrong Item
+O007568,Yes,Late Delivery
+O007601,Yes,Late Delivery
+O007622,Yes,Late Delivery
+O007650,Yes,Wrong Item
+O007655,Yes,Late Delivery
+O007656,Yes,Late Delivery
+O007663,Yes,Wrong Item
+O007698,Yes,Damaged
+O007711,Yes,Wrong Item
+O007714,Yes,Damaged
+O007726,Yes,Late Delivery
+O007741,Yes,Wrong Item
+O007755,Yes,Damaged
+O007756,Yes,Wrong Item
+O007758,Yes,Damaged
+O007771,Yes,Late Delivery
+O007781,Yes,Wrong Item
+O007816,Yes,Late Delivery
+O007835,Yes,Wrong Item
+O007836,Yes,Damaged
+O007863,Yes,Wrong Item
+O007870,Yes,Damaged
+O007883,Yes,Damaged
+O007884,Yes,Damaged
+O007885,Yes,Damaged
+O007892,Yes,Late Delivery
+O007911,Yes,Wrong Item
+O007921,Yes,Wrong Item
+O007926,Yes,Late Delivery
+O007929,Yes,Wrong Item
+O007970,Yes,Late Delivery
+O007978,Yes,Late Delivery
+O007981,Yes,Wrong Item
+O007989,Yes,Late Delivery
+O008031,Yes,Damaged
+O008034,Yes,Late Delivery
+O008036,Yes,Damaged
+O008050,Yes,Wrong Item
+O008054,Yes,Late Delivery
+O008055,Yes,Damaged
+O008058,Yes,Wrong Item
+O008063,Yes,Wrong Item
+O008072,Yes,Damaged
+O008108,Yes,Wrong Item
+O008117,Yes,Damaged
+O008138,Yes,Late Delivery
+O008159,Yes,Wrong Item
+O008174,Yes,Damaged
+O008176,Yes,Damaged
+O008187,Yes,Wrong Item
+O008188,Yes,Damaged
+O008209,Yes,Wrong Item
+O008211,Yes,Damaged
+O008212,Yes,Late Delivery
+O008215,Yes,Late Delivery
+O008223,Yes,Late Delivery
+O008233,Yes,Wrong Item
+O008256,Yes,Damaged
+O008258,Yes,Late Delivery
+O008271,Yes,Late Delivery
+O008286,Yes,Wrong Item
+O008323,Yes,Late Delivery
+O008327,Yes,Late Delivery
+O008350,Yes,Wrong Item
+O008361,Yes,Damaged
+O008364,Yes,Damaged
+O008365,Yes,Wrong Item
+O008368,Yes,Damaged
+O008374,Yes,Damaged
+O008387,Yes,Wrong Item
+O008400,Yes,Wrong Item
+O008420,Yes,Damaged
+O008427,Yes,Damaged
+O008429,Yes,Late Delivery
+O008431,Yes,Wrong Item
+O008438,Yes,Damaged
+O008442,Yes,Damaged
+O008462,Yes,Damaged
+O008465,Yes,Wrong Item
+O008466,Yes,Damaged
+O008486,Yes,Damaged
+O008497,Yes,Late Delivery
+O008501,Yes,Late Delivery
+O008506,Yes,Wrong Item
+O008517,Yes,Late Delivery
+O008526,Yes,Wrong Item
+O008540,Yes,Late Delivery
+O008546,Yes,Late Delivery
+O008565,Yes,Damaged
+O008572,Yes,Damaged
+O008589,Yes,Damaged
+O008595,Yes,Late Delivery
+O008611,Yes,Damaged
+O008618,Yes,Damaged
+O008620,Yes,Damaged
+O008631,Yes,Late Delivery
+O008644,Yes,Late Delivery
+O008659,Yes,Late Delivery
+O008667,Yes,Late Delivery
+O008668,Yes,Damaged
+O008675,Yes,Damaged
+O008681,Yes,Wrong Item
+O008690,Yes,Wrong Item
+O008696,Yes,Damaged
+O008697,Yes,Wrong Item
+O008703,Yes,Wrong Item
+O008715,Yes,Wrong Item
+O008765,Yes,Late Delivery
+O008790,Yes,Damaged
+O008794,Yes,Wrong Item
+O008802,Yes,Damaged
+O008809,Yes,Late Delivery
+O008820,Yes,Late Delivery
+O008834,Yes,Damaged
+O008846,Yes,Damaged
+O008858,Yes,Late Delivery
+O008859,Yes,Wrong Item
+O008878,Yes,Damaged
+O008882,Yes,Damaged
+O008884,Yes,Damaged
+O008887,Yes,Damaged
+O008909,Yes,Wrong Item
+O008950,Yes,Damaged
+O008961,Yes,Late Delivery
+O008972,Yes,Damaged
+O008977,Yes,Wrong Item
+O008987,Yes,Wrong Item
+O009003,Yes,Damaged
+O009016,Yes,Damaged
+O009024,Yes,Damaged
+O009030,Yes,Damaged
+O009036,Yes,Wrong Item
+O009040,Yes,Wrong Item
+O009052,Yes,Late Delivery
+O009055,Yes,Damaged
+O009063,Yes,Late Delivery
+O009078,Yes,Wrong Item
+O009111,Yes,Damaged
+O009130,Yes,Late Delivery
+O009133,Yes,Late Delivery
+O009140,Yes,Wrong Item
+O009151,Yes,Wrong Item
+O009160,Yes,Wrong Item
+O009189,Yes,Damaged
+O009197,Yes,Wrong Item
+O009222,Yes,Damaged
+O009229,Yes,Damaged
+O009235,Yes,Late Delivery
+O009240,Yes,Wrong Item
+O009244,Yes,Late Delivery
+O009245,Yes,Damaged
+O009259,Yes,Late Delivery
+O009261,Yes,Late Delivery
+O009284,Yes,Late Delivery
+O009285,Yes,Late Delivery
+O009302,Yes,Late Delivery
+O009316,Yes,Damaged
+O009329,Yes,Wrong Item
+O009343,Yes,Damaged
+O009346,Yes,Late Delivery
+O009359,Yes,Late Delivery
+O009367,Yes,Late Delivery
+O009376,Yes,Late Delivery
+O009377,Yes,Wrong Item
+O009378,Yes,Late Delivery
+O009386,Yes,Late Delivery
+O009388,Yes,Late Delivery
+O009393,Yes,Damaged
+O009396,Yes,Late Delivery
+O009408,Yes,Wrong Item
+O009434,Yes,Damaged
+O009436,Yes,Damaged
+O009446,Yes,Damaged
+O009447,Yes,Damaged
+O009448,Yes,Wrong Item
+O009489,Yes,Late Delivery
+O009490,Yes,Damaged
+O009502,Yes,Damaged
+O009505,Yes,Wrong Item
+O009506,Yes,Wrong Item
+O009519,Yes,Damaged
+O009528,Yes,Wrong Item
+O009567,Yes,Wrong Item
+O009572,Yes,Wrong Item
+O009575,Yes,Wrong Item
+O009584,Yes,Late Delivery
+O009590,Yes,Wrong Item
+O009591,Yes,Late Delivery
+O009596,Yes,Damaged
+O009612,Yes,Damaged
+O009614,Yes,Wrong Item
+O009622,Yes,Damaged
+O009649,Yes,Damaged
+O009659,Yes,Wrong Item
+O009686,Yes,Damaged
+O009699,Yes,Wrong Item
+O009709,Yes,Late Delivery
+O009713,Yes,Damaged
+O009716,Yes,Late Delivery
+O009727,Yes,Damaged
+O009731,Yes,Wrong Item
+O009733,Yes,Wrong Item
+O009737,Yes,Damaged
+O009765,Yes,Damaged
+O009778,Yes,Damaged
+O009796,Yes,Damaged
+O009807,Yes,Wrong Item
+O009834,Yes,Wrong Item
+O009847,Yes,Late Delivery
+O009863,Yes,Late Delivery
+O009864,Yes,Damaged
+O009883,Yes,Late Delivery
+O009892,Yes,Late Delivery
+O009919,Yes,Damaged
+O009931,Yes,Late Delivery
+O009935,Yes,Late Delivery
+O009939,Yes,Late Delivery
+O009940,Yes,Late Delivery
+O009945,Yes,Late Delivery
+O009954,Yes,Late Delivery
+O009956,Yes,Damaged
+O009969,Yes,Late Delivery
+O009970,Yes,Late Delivery
+O010000,Yes,Damaged
+O010006,Yes,Late Delivery
+O010007,Yes,Late Delivery
+O010008,Yes,Late Delivery
+O010010,Yes,Damaged
+O010012,Yes,Damaged
+O010039,Yes,Late Delivery
+O010047,Yes,Late Delivery
+O010050,Yes,Damaged
+O010056,Yes,Wrong Item
+O010066,Yes,Late Delivery
+O010080,Yes,Wrong Item
+O010106,Yes,Damaged
+O010123,Yes,Late Delivery
+O010126,Yes,Damaged
+O010168,Yes,Late Delivery
+O010185,Yes,Wrong Item
+O010218,Yes,Wrong Item
+O010221,Yes,Damaged
+O010228,Yes,Late Delivery
+O010231,Yes,Wrong Item
+O010238,Yes,Late Delivery
+O010240,Yes,Late Delivery
+O010258,Yes,Damaged
+O010262,Yes,Damaged
+O010269,Yes,Wrong Item
+O010282,Yes,Wrong Item
+O010285,Yes,Damaged
+O010294,Yes,Damaged
+O010301,Yes,Wrong Item
+O010309,Yes,Wrong Item
+O010387,Yes,Wrong Item
+O010389,Yes,Damaged
+O010395,Yes,Damaged
+O010403,Yes,Wrong Item
+O010414,Yes,Late Delivery
+O010439,Yes,Late Delivery
+O010470,Yes,Late Delivery
+O010477,Yes,Damaged
+O010485,Yes,Late Delivery
+O010490,Yes,Late Delivery
+O010502,Yes,Damaged
+O010513,Yes,Damaged
+O010518,Yes,Wrong Item
+O010521,Yes,Damaged
+O010548,Yes,Damaged
+O010553,Yes,Late Delivery
+O010598,Yes,Damaged
+O010614,Yes,Late Delivery
+O010623,Yes,Late Delivery
+O010625,Yes,Late Delivery
+O010631,Yes,Late Delivery
+O010646,Yes,Wrong Item
+O010655,Yes,Damaged
+O010665,Yes,Wrong Item
+O010672,Yes,Wrong Item
+O010680,Yes,Damaged
+O010681,Yes,Wrong Item
+O010683,Yes,Damaged
+O010685,Yes,Damaged
+O010686,Yes,Late Delivery
+O010691,Yes,Wrong Item
+O010695,Yes,Damaged
+O010707,Yes,Damaged
+O010713,Yes,Late Delivery
+O010721,Yes,Wrong Item
+O010760,Yes,Late Delivery
+O010781,Yes,Late Delivery
+O010787,Yes,Wrong Item
+O010792,Yes,Late Delivery
+O010793,Yes,Wrong Item
+O010803,Yes,Late Delivery
+O010804,Yes,Damaged
+O010814,Yes,Late Delivery
+O010823,Yes,Wrong Item
+O010829,Yes,Late Delivery
+O010840,Yes,Wrong Item
+O010859,Yes,Wrong Item
+O010867,Yes,Late Delivery
+O010871,Yes,Wrong Item
+O010899,Yes,Wrong Item
+O010902,Yes,Late Delivery
+O010915,Yes,Damaged
+O010926,Yes,Wrong Item
+O010930,Yes,Late Delivery
+O010931,Yes,Late Delivery
+O010947,Yes,Wrong Item
+O010954,Yes,Damaged
+O010960,Yes,Damaged
+O010972,Yes,Damaged
+O010976,Yes,Damaged
+O010988,Yes,Late Delivery
+O011008,Yes,Damaged
+O011010,Yes,Late Delivery
+O011012,Yes,Late Delivery
+O011024,Yes,Damaged
+O011030,Yes,Late Delivery
+O011041,Yes,Wrong Item
+O011055,Yes,Wrong Item
+O011070,Yes,Damaged
+O011079,Yes,Damaged
+O011085,Yes,Damaged
+O011104,Yes,Damaged
+O011108,Yes,Damaged
+O011116,Yes,Wrong Item
+O011118,Yes,Damaged
+O011160,Yes,Damaged
+O011166,Yes,Damaged
+O011171,Yes,Wrong Item
+O011185,Yes,Wrong Item
+O011187,Yes,Late Delivery
+O011200,Yes,Wrong Item
+O011229,Yes,Wrong Item
+O011230,Yes,Late Delivery
+O011236,Yes,Late Delivery
+O011239,Yes,Damaged
+O011240,Yes,Damaged
+O011264,Yes,Damaged
+O011265,Yes,Wrong Item
+O011272,Yes,Wrong Item
+O011285,Yes,Wrong Item
+O011307,Yes,Damaged
+O011310,Yes,Damaged
+O011313,Yes,Damaged
+O011344,Yes,Late Delivery
+O011370,Yes,Late Delivery
+O011379,Yes,Wrong Item
+O011382,Yes,Damaged
+O011384,Yes,Late Delivery
+O011402,Yes,Wrong Item
+O011420,Yes,Wrong Item
+O011483,Yes,Late Delivery
+O011486,Yes,Damaged
+O011501,Yes,Damaged
+O011506,Yes,Wrong Item
+O011513,Yes,Late Delivery
+O011515,Yes,Wrong Item
+O011518,Yes,Wrong Item
+O011546,Yes,Damaged
+O011566,Yes,Damaged
+O011569,Yes,Wrong Item
+O011570,Yes,Damaged
+O011576,Yes,Late Delivery
+O011586,Yes,Damaged
+O011595,Yes,Damaged
+O011612,Yes,Damaged
+O011615,Yes,Late Delivery
+O011624,Yes,Wrong Item
+O011630,Yes,Damaged
+O011651,Yes,Damaged
+O011660,Yes,Late Delivery
+O011674,Yes,Damaged
+O011675,Yes,Late Delivery
+O011682,Yes,Damaged
+O011704,Yes,Damaged
+O011713,Yes,Damaged
+O011719,Yes,Late Delivery
+O011729,Yes,Late Delivery
+O011730,Yes,Late Delivery
+O011735,Yes,Wrong Item
+O011751,Yes,Wrong Item
+O011755,Yes,Wrong Item
+O011765,Yes,Wrong Item
+O011767,Yes,Damaged
+O011769,Yes,Damaged
+O011770,Yes,Wrong Item
+O011781,Yes,Damaged
+O011797,Yes,Wrong Item
+O011800,Yes,Damaged
+O011802,Yes,Wrong Item
+O011803,Yes,Damaged
+O011808,Yes,Wrong Item
+O011811,Yes,Damaged
+O011822,Yes,Wrong Item
+O011834,Yes,Wrong Item
+O011846,Yes,Damaged
+O011849,Yes,Wrong Item
+O011865,Yes,Late Delivery
+O011871,Yes,Damaged
+O011879,Yes,Wrong Item
+O011894,Yes,Late Delivery
+O011898,Yes,Late Delivery
+O011904,Yes,Late Delivery
+O011923,Yes,Wrong Item
+O011924,Yes,Wrong Item
+O011930,Yes,Wrong Item
+O011941,Yes,Damaged
+O011958,Yes,Late Delivery
+O011977,Yes,Wrong Item
+O011989,Yes,Damaged
+O011993,Yes,Late Delivery
+O012025,Yes,Wrong Item
+O012029,Yes,Damaged
+O012034,Yes,Wrong Item
+O012044,Yes,Late Delivery
+O012046,Yes,Damaged
+O012049,Yes,Wrong Item
+O012060,Yes,Late Delivery
+O012063,Yes,Late Delivery
+O012065,Yes,Damaged
+O012072,Yes,Wrong Item
+O012076,Yes,Wrong Item
+O012100,Yes,Damaged
+O012107,Yes,Wrong Item
+O012123,Yes,Late Delivery
+O012142,Yes,Wrong Item
+O012162,Yes,Wrong Item
+O012164,Yes,Damaged
+O012167,Yes,Damaged
+O012186,Yes,Late Delivery
+O012193,Yes,Late Delivery
+O012204,Yes,Wrong Item
+O012216,Yes,Damaged
+O012220,Yes,Damaged
+O012224,Yes,Wrong Item
+O012231,Yes,Late Delivery
+O012250,Yes,Late Delivery
+O012275,Yes,Late Delivery
+O012283,Yes,Damaged
+O012293,Yes,Wrong Item
+O012308,Yes,Damaged
+O012310,Yes,Wrong Item
+O012329,Yes,Damaged
+O012331,Yes,Damaged
+O012332,Yes,Late Delivery
+O012345,Yes,Late Delivery
+O012351,Yes,Wrong Item
+O012358,Yes,Wrong Item
+O012361,Yes,Wrong Item
+O012364,Yes,Wrong Item
+O012381,Yes,Wrong Item
+O012398,Yes,Wrong Item
+O012402,Yes,Wrong Item
+O012403,Yes,Late Delivery
+O012412,Yes,Damaged
+O012413,Yes,Damaged
+O012424,Yes,Wrong Item
+O012438,Yes,Wrong Item
+O012443,Yes,Wrong Item
+O012444,Yes,Late Delivery
+O012447,Yes,Wrong Item
+O012450,Yes,Damaged
+O012469,Yes,Wrong Item
+O012480,Yes,Wrong Item
+O012507,Yes,Wrong Item
+O012511,Yes,Damaged
+O012523,Yes,Late Delivery
+O012560,Yes,Late Delivery
+O012569,Yes,Damaged
+O012577,Yes,Late Delivery
+O012580,Yes,Damaged
+O012593,Yes,Damaged
+O012603,Yes,Late Delivery
+O012610,Yes,Late Delivery
+O012613,Yes,Wrong Item
+O012637,Yes,Damaged
+O012661,Yes,Damaged
+O012677,Yes,Wrong Item
+O012706,Yes,Damaged
+O012714,Yes,Late Delivery
+O012716,Yes,Wrong Item
+O012740,Yes,Damaged
+O012749,Yes,Wrong Item
+O012772,Yes,Wrong Item
+O012791,Yes,Damaged
+O012799,Yes,Wrong Item
+O012802,Yes,Wrong Item
+O012805,Yes,Late Delivery
+O012859,Yes,Damaged
+O012864,Yes,Late Delivery
+O012877,Yes,Wrong Item
+O012885,Yes,Wrong Item
+O012895,Yes,Late Delivery
+O012906,Yes,Damaged
+O012913,Yes,Late Delivery
+O012915,Yes,Late Delivery
+O012924,Yes,Wrong Item
+O012926,Yes,Damaged
+O012941,Yes,Wrong Item
+O012972,Yes,Wrong Item
+O012984,Yes,Wrong Item
+O012990,Yes,Wrong Item
+O013004,Yes,Late Delivery
+O013023,Yes,Wrong Item
+O013026,Yes,Wrong Item
+O013035,Yes,Wrong Item
+O013040,Yes,Late Delivery
+O013045,Yes,Late Delivery
+O013049,Yes,Wrong Item
+O013053,Yes,Damaged
+O013084,Yes,Wrong Item
+O013101,Yes,Wrong Item
+O013104,Yes,Late Delivery
+O013112,Yes,Wrong Item
+O013118,Yes,Late Delivery
+O013138,Yes,Damaged
+O013146,Yes,Wrong Item
+O013150,Yes,Damaged
+O013151,Yes,Wrong Item
+O013162,Yes,Late Delivery
+O013163,Yes,Late Delivery
+O013164,Yes,Damaged
+O013168,Yes,Late Delivery
+O013173,Yes,Damaged
+O013179,Yes,Wrong Item
+O013236,Yes,Late Delivery
+O013256,Yes,Damaged
+O013264,Yes,Late Delivery
+O013265,Yes,Late Delivery
+O013268,Yes,Wrong Item
+O013275,Yes,Late Delivery
+O013278,Yes,Damaged
+O013280,Yes,Late Delivery
+O013300,Yes,Wrong Item
+O013312,Yes,Damaged
+O013316,Yes,Wrong Item
+O013329,Yes,Wrong Item
+O013342,Yes,Late Delivery
+O013382,Yes,Late Delivery
+O013393,Yes,Wrong Item
+O013416,Yes,Damaged
+O013419,Yes,Wrong Item
+O013426,Yes,Damaged
+O013427,Yes,Damaged
+O013465,Yes,Wrong Item
+O013478,Yes,Late Delivery
+O013515,Yes,Wrong Item
+O013519,Yes,Late Delivery
+O013523,Yes,Damaged
+O013534,Yes,Wrong Item
+O013544,Yes,Damaged
+O013550,Yes,Late Delivery
+O013552,Yes,Damaged
+O013572,Yes,Late Delivery
+O013577,Yes,Wrong Item
+O013586,Yes,Damaged
+O013588,Yes,Damaged
+O013602,Yes,Wrong Item
+O013620,Yes,Damaged
+O013631,Yes,Damaged
+O013643,Yes,Wrong Item
+O013658,Yes,Damaged
+O013666,Yes,Late Delivery
+O013667,Yes,Wrong Item
+O013670,Yes,Wrong Item
+O013672,Yes,Damaged
+O013675,Yes,Late Delivery
+O013678,Yes,Wrong Item
+O013680,Yes,Damaged
+O013691,Yes,Damaged
+O013697,Yes,Late Delivery
+O013704,Yes,Damaged
+O013707,Yes,Damaged
+O013724,Yes,Wrong Item
+O013725,Yes,Damaged
+O013729,Yes,Late Delivery
+O013771,Yes,Wrong Item
+O013773,Yes,Late Delivery
+O013776,Yes,Late Delivery
+O013783,Yes,Late Delivery
+O013786,Yes,Wrong Item
+O013788,Yes,Damaged
+O013793,Yes,Damaged
+O013821,Yes,Damaged
+O013823,Yes,Wrong Item
+O013835,Yes,Wrong Item
+O013843,Yes,Wrong Item
+O013855,Yes,Wrong Item
+O013858,Yes,Damaged
+O013860,Yes,Damaged
+O013862,Yes,Late Delivery
+O013865,Yes,Late Delivery
+O013872,Yes,Wrong Item
+O013873,Yes,Late Delivery
+O013896,Yes,Damaged
+O013908,Yes,Late Delivery
+O013926,Yes,Wrong Item
+O013938,Yes,Late Delivery
+O013946,Yes,Wrong Item
+O013952,Yes,Late Delivery
+O013975,Yes,Damaged
+O013993,Yes,Late Delivery
+O013995,Yes,Damaged
+O014000,Yes,Wrong Item
+O014007,Yes,Wrong Item
+O014008,Yes,Late Delivery
+O014011,Yes,Wrong Item
+O014016,Yes,Damaged
+O014021,Yes,Wrong Item
+O014030,Yes,Wrong Item
+O014033,Yes,Wrong Item
+O014042,Yes,Late Delivery
+O014043,Yes,Late Delivery
+O014055,Yes,Damaged
+O014061,Yes,Damaged
+O014065,Yes,Damaged
+O014073,Yes,Damaged
+O014079,Yes,Wrong Item
+O014085,Yes,Late Delivery
+O014089,Yes,Wrong Item
+O014099,Yes,Damaged
+O014104,Yes,Wrong Item
+O014105,Yes,Late Delivery
+O014124,Yes,Late Delivery
+O014139,Yes,Damaged
+O014147,Yes,Damaged
+O014148,Yes,Damaged
+O014159,Yes,Late Delivery
+O014176,Yes,Late Delivery
+O014182,Yes,Damaged
+O014203,Yes,Wrong Item
+O014227,Yes,Damaged
+O014230,Yes,Late Delivery
+O014236,Yes,Late Delivery
+O014239,Yes,Wrong Item
+O014245,Yes,Damaged
+O014254,Yes,Late Delivery
+O014255,Yes,Late Delivery
+O014266,Yes,Damaged
+O014270,Yes,Wrong Item
+O014280,Yes,Late Delivery
+O014282,Yes,Damaged
+O014299,Yes,Wrong Item
+O014304,Yes,Late Delivery
+O014315,Yes,Wrong Item
+O014322,Yes,Late Delivery
+O014338,Yes,Damaged
+O014342,Yes,Damaged
+O014356,Yes,Late Delivery
+O014361,Yes,Damaged
+O014384,Yes,Damaged
+O014385,Yes,Late Delivery
+O014387,Yes,Damaged
+O014389,Yes,Damaged
+O014394,Yes,Late Delivery
+O014398,Yes,Wrong Item
+O014399,Yes,Damaged
+O014406,Yes,Late Delivery
+O014420,Yes,Damaged
+O014426,Yes,Wrong Item
+O014434,Yes,Late Delivery
+O014441,Yes,Damaged
+O014447,Yes,Wrong Item
+O014453,Yes,Wrong Item
+O014495,Yes,Wrong Item
+O014502,Yes,Damaged
+O014514,Yes,Wrong Item
+O014515,Yes,Wrong Item
+O014522,Yes,Damaged
+O014536,Yes,Late Delivery
+O014543,Yes,Damaged
+O014586,Yes,Damaged
+O014590,Yes,Wrong Item
+O014599,Yes,Late Delivery
+O014610,Yes,Wrong Item
+O014612,Yes,Damaged
+O014624,Yes,Late Delivery
+O014632,Yes,Wrong Item
+O014636,Yes,Damaged
+O014643,Yes,Late Delivery
+O014650,Yes,Damaged
+O014668,Yes,Wrong Item
+O014679,Yes,Damaged
+O014707,Yes,Damaged
+O014711,Yes,Wrong Item
+O014725,Yes,Late Delivery
+O014733,Yes,Late Delivery
+O014737,Yes,Late Delivery
+O014757,Yes,Late Delivery
+O014772,Yes,Damaged
+O014781,Yes,Wrong Item
+O014816,Yes,Damaged
+O014818,Yes,Wrong Item
+O014822,Yes,Wrong Item
+O014824,Yes,Damaged
+O014841,Yes,Damaged
+O014845,Yes,Wrong Item
+O014847,Yes,Damaged
+O014882,Yes,Late Delivery
+O014884,Yes,Damaged
+O014895,Yes,Late Delivery
+O014896,Yes,Wrong Item
+O014897,Yes,Wrong Item
+O014900,Yes,Wrong Item
+O014968,Yes,Damaged
+O014975,Yes,Damaged
+O014983,Yes,Wrong Item
+O014989,Yes,Wrong Item
+O014994,Yes,Wrong Item
+O015002,Yes,Damaged
+O015017,Yes,Wrong Item
+O015022,Yes,Wrong Item
+O015025,Yes,Damaged
+O015029,Yes,Late Delivery
+O015062,Yes,Wrong Item
+O015066,Yes,Late Delivery
+O015068,Yes,Damaged
+O015080,Yes,Damaged
+O015108,Yes,Wrong Item
+O015110,Yes,Wrong Item
+O015111,Yes,Damaged
+O015132,Yes,Wrong Item
+O015153,Yes,Late Delivery
+O015154,Yes,Wrong Item
+O015165,Yes,Late Delivery
+O015176,Yes,Damaged
+O015184,Yes,Late Delivery
+O015207,Yes,Wrong Item
+O015215,Yes,Late Delivery
+O015219,Yes,Damaged
+O015228,Yes,Wrong Item
+O015250,Yes,Damaged
+O015265,Yes,Late Delivery
+O015267,Yes,Wrong Item
+O015272,Yes,Late Delivery
+O015302,Yes,Damaged
+O015304,Yes,Late Delivery
+O015308,Yes,Wrong Item
+O015322,Yes,Damaged
+O015328,Yes,Damaged
+O015333,Yes,Late Delivery
+O015361,Yes,Late Delivery
+O015363,Yes,Damaged
+O015371,Yes,Wrong Item
+O015383,Yes,Late Delivery
+O015401,Yes,Damaged
+O015411,Yes,Damaged
+O015412,Yes,Wrong Item
+O015420,Yes,Damaged
+O015421,Yes,Late Delivery
+O015423,Yes,Wrong Item
+O015432,Yes,Damaged
+O015445,Yes,Late Delivery
+O015448,Yes,Wrong Item
+O015464,Yes,Late Delivery
+O015467,Yes,Wrong Item
+O015484,Yes,Wrong Item
+O015490,Yes,Wrong Item
+O015503,Yes,Wrong Item
+O015507,Yes,Damaged
+O015518,Yes,Wrong Item
+O015537,Yes,Wrong Item
+O015547,Yes,Damaged
+O015555,Yes,Late Delivery
+O015556,Yes,Late Delivery
+O015575,Yes,Late Delivery
+O015580,Yes,Damaged
+O015590,Yes,Damaged
+O015593,Yes,Late Delivery
+O015598,Yes,Late Delivery
+O015599,Yes,Wrong Item
+O015610,Yes,Damaged
+O015629,Yes,Damaged
+O015640,Yes,Wrong Item
+O015642,Yes,Late Delivery
+O015645,Yes,Wrong Item
+O015659,Yes,Wrong Item
+O015670,Yes,Damaged
+O015671,Yes,Late Delivery
+O015676,Yes,Damaged
+O015682,Yes,Late Delivery
+O015694,Yes,Damaged
+O015719,Yes,Damaged
+O015728,Yes,Late Delivery
+O015764,Yes,Damaged
+O015773,Yes,Damaged
+O015776,Yes,Damaged
+O015807,Yes,Late Delivery
+O015811,Yes,Damaged
+O015812,Yes,Late Delivery
+O015815,Yes,Damaged
+O015820,Yes,Damaged
+O015830,Yes,Damaged
+O015833,Yes,Wrong Item
+O015852,Yes,Wrong Item
+O015854,Yes,Late Delivery
+O015856,Yes,Late Delivery
+O015861,Yes,Late Delivery
+O015864,Yes,Wrong Item
+O015868,Yes,Wrong Item
+O015871,Yes,Late Delivery
+O015882,Yes,Wrong Item
+O015886,Yes,Late Delivery
+O015922,Yes,Damaged
+O015932,Yes,Damaged
+O015960,Yes,Wrong Item
+O015962,Yes,Late Delivery
+O015965,Yes,Late Delivery
+O015966,Yes,Wrong Item
+O015973,Yes,Wrong Item
+O016002,Yes,Wrong Item
+O016035,Yes,Late Delivery
+O016037,Yes,Late Delivery
+O016059,Yes,Late Delivery
+O016066,Yes,Late Delivery
+O016068,Yes,Late Delivery
+O016071,Yes,Late Delivery
+O016077,Yes,Damaged
+O016093,Yes,Wrong Item
+O016101,Yes,Late Delivery
+O016138,Yes,Wrong Item
+O016140,Yes,Damaged
+O016145,Yes,Damaged
+O016162,Yes,Damaged
+O016166,Yes,Damaged
+O016178,Yes,Wrong Item
+O016193,Yes,Damaged
+O016201,Yes,Late Delivery
+O016216,Yes,Wrong Item
+O016233,Yes,Damaged
+O016246,Yes,Damaged
+O016247,Yes,Wrong Item
+O016248,Yes,Late Delivery
+O016262,Yes,Damaged
+O016277,Yes,Damaged
+O016285,Yes,Wrong Item
+O016318,Yes,Late Delivery
+O016332,Yes,Late Delivery
+O016334,Yes,Wrong Item
+O016345,Yes,Damaged
+O016352,Yes,Damaged
+O016353,Yes,Late Delivery
+O016354,Yes,Wrong Item
+O016377,Yes,Damaged
+O016385,Yes,Wrong Item
+O016387,Yes,Damaged
+O016391,Yes,Damaged
+O016395,Yes,Damaged
+O016396,Yes,Late Delivery
+O016402,Yes,Late Delivery
+O016404,Yes,Damaged
+O016411,Yes,Late Delivery
+O016419,Yes,Wrong Item
+O016420,Yes,Wrong Item
+O016429,Yes,Late Delivery
+O016433,Yes,Wrong Item
+O016436,Yes,Wrong Item
+O016438,Yes,Late Delivery
+O016443,Yes,Wrong Item
+O016448,Yes,Wrong Item
+O016456,Yes,Damaged
+O016462,Yes,Late Delivery
+O016466,Yes,Wrong Item
+O016468,Yes,Damaged
+O016472,Yes,Wrong Item
+O016476,Yes,Damaged
+O016480,Yes,Damaged
+O016487,Yes,Late Delivery
+O016492,Yes,Wrong Item
+O016507,Yes,Late Delivery
+O016514,Yes,Late Delivery
+O016531,Yes,Damaged
+O016537,Yes,Late Delivery
+O016538,Yes,Late Delivery
+O016547,Yes,Damaged
+O016558,Yes,Late Delivery
+O016559,Yes,Late Delivery
+O016581,Yes,Late Delivery
+O016583,Yes,Damaged
+O016590,Yes,Late Delivery
+O016596,Yes,Wrong Item
+O016602,Yes,Wrong Item
+O016606,Yes,Late Delivery
+O016624,Yes,Wrong Item
+O016643,Yes,Damaged
+O016649,Yes,Damaged
+O016659,Yes,Wrong Item
+O016660,Yes,Late Delivery
+O016665,Yes,Wrong Item
+O016685,Yes,Late Delivery
+O016687,Yes,Late Delivery
+O016693,Yes,Damaged
+O016695,Yes,Wrong Item
+O016743,Yes,Damaged
+O016750,Yes,Wrong Item
+O016763,Yes,Wrong Item
+O016769,Yes,Damaged
+O016771,Yes,Damaged
+O016783,Yes,Late Delivery
+O016789,Yes,Damaged
+O016796,Yes,Wrong Item
+O016798,Yes,Wrong Item
+O016808,Yes,Late Delivery
+O016828,Yes,Wrong Item
+O016837,Yes,Damaged
+O016848,Yes,Late Delivery
+O016856,Yes,Wrong Item
+O016857,Yes,Wrong Item
+O016861,Yes,Wrong Item
+O016873,Yes,Late Delivery
+O016890,Yes,Wrong Item
+O016903,Yes,Late Delivery
+O016907,Yes,Damaged
+O016917,Yes,Late Delivery
+O016922,Yes,Late Delivery
+O016929,Yes,Late Delivery
+O016939,Yes,Damaged
+O016950,Yes,Wrong Item
+O016978,Yes,Wrong Item
+O016999,Yes,Wrong Item
+O017003,Yes,Wrong Item
+O017005,Yes,Damaged
+O017014,Yes,Wrong Item
+O017025,Yes,Damaged
+O017026,Yes,Late Delivery
+O017028,Yes,Late Delivery
+O017030,Yes,Damaged
+O017037,Yes,Late Delivery
+O017046,Yes,Damaged
+O017061,Yes,Late Delivery
+O017064,Yes,Damaged
+O017066,Yes,Wrong Item
+O017070,Yes,Wrong Item
+O017082,Yes,Wrong Item
+O017087,Yes,Late Delivery
+O017098,Yes,Damaged
+O017103,Yes,Damaged
+O017133,Yes,Wrong Item
+O017162,Yes,Wrong Item
+O017163,Yes,Late Delivery
+O017196,Yes,Damaged
+O017202,Yes,Late Delivery
+O017204,Yes,Wrong Item
+O017206,Yes,Wrong Item
+O017207,Yes,Late Delivery
+O017213,Yes,Wrong Item
+O017215,Yes,Late Delivery
+O017222,Yes,Late Delivery
+O017228,Yes,Late Delivery
+O017243,Yes,Damaged
+O017245,Yes,Wrong Item
+O017272,Yes,Damaged
+O017274,Yes,Late Delivery
+O017278,Yes,Wrong Item
+O017286,Yes,Damaged
+O017288,Yes,Wrong Item
+O017289,Yes,Damaged
+O017290,Yes,Late Delivery
+O017292,Yes,Damaged
+O017296,Yes,Damaged
+O017301,Yes,Late Delivery
+O017306,Yes,Damaged
+O017319,Yes,Wrong Item
+O017343,Yes,Late Delivery
+O017346,Yes,Late Delivery
+O017373,Yes,Wrong Item
+O017379,Yes,Wrong Item
+O017392,Yes,Damaged
+O017419,Yes,Damaged
+O017430,Yes,Damaged
+O017431,Yes,Damaged
+O017446,Yes,Damaged
+O017451,Yes,Late Delivery
+O017457,Yes,Damaged
+O017460,Yes,Wrong Item
+O017476,Yes,Late Delivery
+O017477,Yes,Wrong Item
+O017482,Yes,Late Delivery
+O017507,Yes,Damaged
+O017518,Yes,Wrong Item
+O017519,Yes,Wrong Item
+O017532,Yes,Wrong Item
+O017550,Yes,Late Delivery
+O017551,Yes,Damaged
+O017552,Yes,Damaged
+O017556,Yes,Late Delivery
+O017557,Yes,Wrong Item
+O017566,Yes,Damaged
+O017590,Yes,Late Delivery
+O017593,Yes,Late Delivery
+O017595,Yes,Late Delivery
+O017596,Yes,Wrong Item
+O017608,Yes,Late Delivery
+O017612,Yes,Wrong Item
+O017615,Yes,Damaged
+O017617,Yes,Damaged
+O017629,Yes,Wrong Item
+O017641,Yes,Damaged
+O017655,Yes,Damaged
+O017656,Yes,Wrong Item
+O017667,Yes,Wrong Item
+O017695,Yes,Damaged
+O017735,Yes,Late Delivery
+O017736,Yes,Wrong Item
+O017744,Yes,Damaged
+O017765,Yes,Damaged
+O017775,Yes,Wrong Item
+O017779,Yes,Damaged
+O017802,Yes,Wrong Item
+O017806,Yes,Wrong Item
+O017811,Yes,Wrong Item
+O017818,Yes,Wrong Item
+O017851,Yes,Late Delivery
+O017861,Yes,Late Delivery
+O017866,Yes,Damaged
+O017892,Yes,Late Delivery
+O017893,Yes,Damaged
+O017906,Yes,Late Delivery
+O017912,Yes,Damaged
+O017916,Yes,Damaged
+O017920,Yes,Wrong Item
+O017937,Yes,Late Delivery
+O017958,Yes,Wrong Item
+O017960,Yes,Late Delivery
+O017962,Yes,Wrong Item
+O017978,Yes,Late Delivery
+O017979,Yes,Wrong Item
+O018005,Yes,Late Delivery
+O018008,Yes,Wrong Item
+O018013,Yes,Late Delivery
+O018021,Yes,Damaged
+O018022,Yes,Late Delivery
+O018034,Yes,Late Delivery
+O018044,Yes,Late Delivery
+O018053,Yes,Wrong Item
+O018066,Yes,Late Delivery
+O018075,Yes,Wrong Item
+O018091,Yes,Wrong Item
+O018095,Yes,Late Delivery
+O018102,Yes,Damaged
+O018121,Yes,Wrong Item
+O018130,Yes,Late Delivery
+O018131,Yes,Damaged
+O018139,Yes,Late Delivery
+O018161,Yes,Wrong Item
+O018164,Yes,Late Delivery
+O018168,Yes,Damaged
+O018175,Yes,Wrong Item
+O018177,Yes,Damaged
+O018229,Yes,Damaged
+O018265,Yes,Late Delivery
+O018280,Yes,Wrong Item
+O018291,Yes,Late Delivery
+O018313,Yes,Damaged
+O018316,Yes,Wrong Item
+O018318,Yes,Wrong Item
+O018327,Yes,Wrong Item
+O018382,Yes,Damaged
+O018385,Yes,Damaged
+O018393,Yes,Damaged
+O018404,Yes,Damaged
+O018407,Yes,Late Delivery
+O018412,Yes,Late Delivery
+O018427,Yes,Wrong Item
+O018442,Yes,Late Delivery
+O018447,Yes,Wrong Item
+O018448,Yes,Wrong Item
+O018449,Yes,Damaged
+O018457,Yes,Damaged
+O018459,Yes,Damaged
+O018462,Yes,Late Delivery
+O018463,Yes,Late Delivery
+O018467,Yes,Wrong Item
+O018469,Yes,Damaged
+O018471,Yes,Damaged
+O018483,Yes,Late Delivery
+O018502,Yes,Damaged
+O018517,Yes,Late Delivery
+O018522,Yes,Damaged
+O018539,Yes,Damaged
+O018545,Yes,Damaged
+O018563,Yes,Damaged
+O018566,Yes,Damaged
+O018592,Yes,Wrong Item
+O018599,Yes,Damaged
+O018614,Yes,Damaged
+O018619,Yes,Late Delivery
+O018628,Yes,Wrong Item
+O018678,Yes,Wrong Item
+O018695,Yes,Late Delivery
+O018719,Yes,Wrong Item
+O018724,Yes,Damaged
+O018738,Yes,Damaged
+O018755,Yes,Wrong Item
+O018759,Yes,Late Delivery
+O018764,Yes,Late Delivery
+O018769,Yes,Wrong Item
+O018774,Yes,Late Delivery
+O018789,Yes,Damaged
+O018800,Yes,Late Delivery
+O018815,Yes,Wrong Item
+O018818,Yes,Wrong Item
+O018822,Yes,Wrong Item
+O018829,Yes,Late Delivery
+O018859,Yes,Damaged
+O018863,Yes,Wrong Item
+O018869,Yes,Late Delivery
+O018885,Yes,Wrong Item
+O018886,Yes,Wrong Item
+O018901,Yes,Wrong Item
+O018940,Yes,Wrong Item
+O018944,Yes,Damaged
+O018953,Yes,Wrong Item
+O018958,Yes,Late Delivery
+O018968,Yes,Late Delivery
+O018988,Yes,Late Delivery
+O019000,Yes,Damaged
+O019001,Yes,Wrong Item
+O019004,Yes,Damaged
+O019013,Yes,Damaged
+O019025,Yes,Damaged
+O019035,Yes,Wrong Item
+O019040,Yes,Damaged
+O019041,Yes,Damaged
+O019042,Yes,Late Delivery
+O019044,Yes,Late Delivery
+O019047,Yes,Late Delivery
+O019083,Yes,Late Delivery
+O019087,Yes,Late Delivery
+O019094,Yes,Wrong Item
+O019134,Yes,Late Delivery
+O019137,Yes,Late Delivery
+O019142,Yes,Damaged
+O019149,Yes,Damaged
+O019150,Yes,Damaged
+O019151,Yes,Wrong Item
+O019177,Yes,Late Delivery
+O019178,Yes,Late Delivery
+O019182,Yes,Damaged
+O019186,Yes,Late Delivery
+O019220,Yes,Late Delivery
+O019224,Yes,Wrong Item
+O019228,Yes,Wrong Item
+O019234,Yes,Wrong Item
+O019250,Yes,Wrong Item
+O019271,Yes,Late Delivery
+O019276,Yes,Damaged
+O019280,Yes,Late Delivery
+O019287,Yes,Late Delivery
+O019288,Yes,Damaged
+O019291,Yes,Damaged
+O019298,Yes,Damaged
+O019335,Yes,Late Delivery
+O019337,Yes,Late Delivery
+O019346,Yes,Damaged
+O019355,Yes,Wrong Item
+O019360,Yes,Damaged
+O019365,Yes,Damaged
+O019372,Yes,Late Delivery
+O019383,Yes,Wrong Item
+O019392,Yes,Late Delivery
+O019393,Yes,Wrong Item
+O019406,Yes,Damaged
+O019409,Yes,Damaged
+O019413,Yes,Late Delivery
+O019415,Yes,Wrong Item
+O019416,Yes,Damaged
+O019419,Yes,Late Delivery
+O019438,Yes,Wrong Item
+O019441,Yes,Late Delivery
+O019442,Yes,Wrong Item
+O019453,Yes,Damaged
+O019477,Yes,Wrong Item
+O019502,Yes,Damaged
+O019503,Yes,Wrong Item
+O019506,Yes,Damaged
+O019509,Yes,Late Delivery
+O019535,Yes,Damaged
+O019536,Yes,Wrong Item
+O019545,Yes,Late Delivery
+O019552,Yes,Late Delivery
+O019553,Yes,Wrong Item
+O019554,Yes,Damaged
+O019555,Yes,Wrong Item
+O019562,Yes,Late Delivery
+O019567,Yes,Damaged
+O019571,Yes,Wrong Item
+O019578,Yes,Damaged
+O019580,Yes,Damaged
+O019584,Yes,Damaged
+O019587,Yes,Damaged
+O019594,Yes,Wrong Item
+O019600,Yes,Late Delivery
+O019616,Yes,Wrong Item
+O019619,Yes,Wrong Item
+O019620,Yes,Damaged
+O019623,Yes,Late Delivery
+O019625,Yes,Late Delivery
+O019630,Yes,Late Delivery
+O019638,Yes,Wrong Item
+O019639,Yes,Damaged
+O019641,Yes,Late Delivery
+O019643,Yes,Wrong Item
+O019648,Yes,Wrong Item
+O019652,Yes,Damaged
+O019660,Yes,Wrong Item
+O019662,Yes,Wrong Item
+O019665,Yes,Late Delivery
+O019673,Yes,Late Delivery
+O019691,Yes,Wrong Item
+O019692,Yes,Damaged
+O019696,Yes,Late Delivery
+O019716,Yes,Wrong Item
+O019718,Yes,Damaged
+O019725,Yes,Damaged
+O019726,Yes,Wrong Item
+O019740,Yes,Damaged
+O019751,Yes,Wrong Item
+O019779,Yes,Damaged
+O019780,Yes,Wrong Item
+O019784,Yes,Wrong Item
+O019808,Yes,Wrong Item
+O019809,Yes,Late Delivery
+O019820,Yes,Wrong Item
+O019824,Yes,Late Delivery
+O019829,Yes,Late Delivery
+O019831,Yes,Damaged
+O019842,Yes,Wrong Item
+O019849,Yes,Damaged
+O019851,Yes,Late Delivery
+O019916,Yes,Damaged
+O019919,Yes,Damaged
+O019934,Yes,Wrong Item
+O019944,Yes,Late Delivery
+O019972,Yes,Late Delivery
+O019980,Yes,Late Delivery
+O019981,Yes,Damaged
+O019984,Yes,Damaged
+O019998,Yes,Late Delivery
