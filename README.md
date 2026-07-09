@@ -157,24 +157,29 @@ Monitors logistics performance through:
 ## 📷 Dashboard Preview
 
 ### Executive Overview
+<img width="1181" height="672" alt="Screenshot 2026-07-09 102203" src="https://github.com/user-attachments/assets/841cdd28-80d1-4c3e-807d-23792e2c28a3" />
 
 
 
 ### Sales Analysis
 
-(Add Screenshot Here)
+<img width="1162" height="667" alt="Screenshot 2026-07-09 102237" src="https://github.com/user-attachments/assets/d94f9b2a-0bca-4f7b-8a99-36bfee473a02" />
+
 
 ### Customer Analysis
 
-(Add Screenshot Here)
+<img width="1167" height="652" alt="Screenshot 2026-07-09 102302" src="https://github.com/user-attachments/assets/771f1feb-3d67-4f82-82b1-d1fcf34aad13" />
+
 
 ### Product & Profit Analysis
 
-(Add Screenshot Here)
+<img width="1162" height="662" alt="Screenshot 2026-07-09 102402" src="https://github.com/user-attachments/assets/86b10959-c40a-4724-900b-24a24c52e903" />
+
 
 ### Shipping & Returns Analysis
 
-(Add Screenshot Here)
+<img width="1167" height="653" alt="Screenshot 2026-07-09 102427" src="https://github.com/user-attachments/assets/42088b8e-9ab3-4e83-8eec-578b80b8af66" />
+
 
 ---
 
